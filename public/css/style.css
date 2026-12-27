@@ -1,0 +1,37 @@
+:root{--navy:#0b2a4a;--blue:#2f80d1;--pale:#eaf4fd;--line:#cfe0f0;--mute:#4d647c}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--navy);font:1.05rem/1.6 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:52rem;margin:auto;padding:0 1.25rem}
+header{border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;padding-block:1rem;align-items:center}
+nav a{text-decoration:none;color:var(--navy)}
+nav a[aria-current]{border-bottom:2px solid var(--blue)}
+.logo{font-weight:800;margin-right:auto;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;letter-spacing:-.03em;margin:2.5rem 0 1rem}
+h2{font-size:1.2rem;margin:1.5rem 0 .5rem}
+h2::first-letter{text-transform:uppercase}
+a{color:#1763a8}
+label{display:flex;flex-direction:column;font-size:.9rem;color:var(--mute);margin:.5rem 0}
+input{font:inherit;color:var(--navy);padding:.55rem .7rem;border:1px solid var(--line);border-radius:6px;background:#fff;min-width:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.fields,.slot{display:flex;flex-wrap:wrap;gap:.75rem;align-items:end}
+.slot label{flex:1 1 8rem}
+button,.btn{font:inherit;cursor:pointer;background:var(--navy);color:#fff;border:0;border-radius:6px;padding:.65rem 1.1rem;text-decoration:none;transition:background .2s}
+button:hover,.btn:hover{background:var(--blue)}
+.link,.link:hover{background:none;color:#1763a8;padding:.6rem 0;text-decoration:underline}
+.day{border-top:2px solid var(--navy);margin:2rem 0}
+.total,.big{font-weight:700;font-variant-numeric:tabular-nums}
+.big{background:var(--pale);padding:1rem 1.5rem;font-size:1.3rem}
+.big span{display:block;font-size:2.6rem;line-height:1.2}
+.msg{font-size:.9rem;color:var(--mute);min-height:1.5em}
+.tools{list-style:none;padding:0}
+.tools li,.history li{display:flex;flex-wrap:wrap;gap:.25rem 1rem;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:.9rem 0}
+.history li span{flex:1}
+footer{margin-top:4rem;background:var(--pale);padding:1.5rem 0;font-size:.9rem}
+footer a{margin-right:1rem;display:inline-block}
+#sheet{display:none}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #999;padding:.35rem;text-align:left;font-size:.85rem}
+.sign{margin-top:3rem;white-space:pre-wrap}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{header,footer,main>:not(#sheet){display:none!important}#sheet{display:block}}

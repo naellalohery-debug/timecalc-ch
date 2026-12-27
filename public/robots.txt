@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://time-calc-ch.pages.dev/sitemap.xml
